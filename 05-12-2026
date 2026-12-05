@@ -1,0 +1,12 @@
+def armstrong(n, digits):
+    if n == 0:
+        return 0
+    return (n % 10) ** digits + armstrong(n // 10, digits)
+
+n = int(input())
+digits = len(str(n))
+
+if armstrong(n, digits) == n:
+    print("Armstrong")
+else:
+    print("Not Armstrong")
